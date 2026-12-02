@@ -1,0 +1,13 @@
+name = "unavoidable_four"
+version = "1.0.0"
+defaultTargets = ["UnavoidableFour"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+[[lean_lib]]
+name = "UnavoidableFour"
+srcDir = "Proofs"
+roots = ["GrowCore", "GrowStep", "FastGrow", "Upper4", "Upper5", "Upper6", "Upper8", "Upper10", "Shapes", "LowerCore", "LowerCoreSorted", "Lower4", "Lower5", "Lower7", "Lower9", "Ramsey44", "CoverFour", "Audit"]
